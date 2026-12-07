@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'DM Sans', sans-serif;
+  --font-display: 'Manrope', 'DM Sans', sans-serif;
+
+  --color-canvas: #f8f9f5;
+  --color-ink: #1d2321;
+
+  --color-lime-100: #efffcf;
+  --color-lime-300: #d6ff74;
+  --color-lime-500: #9bcf3f;
+  --color-lime-700: #557d18;
+  --color-lime-950: #26330f;
+
+  --color-coral-100: #fff0eb;
+  --color-coral-200: #ffd8cc;
+  --color-coral-300: #ffb6a5;
+  --color-coral-500: #e9785e;
+  --color-coral-950: #4a1c13;
+
+  --color-lavender-100: #eeeaff;
+  --color-lavender-500: #a797e9;
+  --color-lavender-950: #30265d;
+
+  --color-sky-100: #dff4f7;
+  --color-sky-500: #6cbec9;
+  --color-sky-950: #173e45;
+
+  --color-yellow-100: #fff8b8;
+  --color-yellow-500: #e5ba3e;
+  --color-yellow-950: #4f3b04;
+
+  --color-teal-100: #e1f4f1;
+  --color-teal-300: #a8dad6;
+  --color-teal-500: #6ebdb6;
+  --color-teal-700: #307a74;
+  --color-teal-950: #173f3d;
+}
+
+@layer base {
+  html {
+    background: var(--color-canvas);
+  }
+
+  body {
+    margin: 0;
+    background: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-feature-settings: 'ss01' 1, 'cv11' 1;
+  }
+
+  button,
+  [role='button'] {
+    cursor: pointer;
+  }
+
+  ::selection {
+    background: var(--color-lime-300);
+    color: var(--color-ink);
+  }
+}
